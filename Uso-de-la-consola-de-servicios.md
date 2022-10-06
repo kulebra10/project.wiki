@@ -8,6 +8,12 @@ Una vez dentro únicamente nos interesan estas dos pestañas:
 
 ![imagen](https://user-images.githubusercontent.com/114173136/194362393-9e8f0a28-415e-444b-b382-aa3820e00ea0.png)
 
+## Catálogo 
+Aquí podremos buscar cualquier servicio por su nombre principalmente, aunque tendremos más criterios de filtrado que podremos aplicar:
+
+![imagen](https://user-images.githubusercontent.com/114173136/194362869-3c57d293-6872-4f32-9119-a3550786cb50.png)
+
+
 
 
 
