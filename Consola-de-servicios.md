@@ -4,5 +4,10 @@ Para acceder a la consola de servicios podemos acceder desde Flexcloud ([Flexclo
 
 ![imagen](https://user-images.githubusercontent.com/114173136/194361954-c1c487ec-b5fb-4666-9440-1a0d795156d9.png)
 
+Una vez dentro únicamente nos interesan estas dos pestañas:
+
+![imagen](https://user-images.githubusercontent.com/114173136/194362393-9e8f0a28-415e-444b-b382-aa3820e00ea0.png)
+
+
 
 
