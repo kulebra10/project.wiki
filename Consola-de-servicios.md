@@ -1,4 +1,7 @@
-En este apartado veremos los pasos a seguir para la consulta de las llamadas a los distintos WS expuestos
+En este apartado veremos los pasos a seguir para la consulta de las llamadas a los distintos WS expuestos.
+
+Para acceder a la consola de servicios podemos acceder desde Flexcloud ([Flexcloud](http://flexcloud.ejiedes.net/flextree/)):
+![imagen](https://user-images.githubusercontent.com/114173136/194361954-c1c487ec-b5fb-4666-9440-1a0d795156d9.png)
 
 
-![imagen](https://user-images.githubusercontent.com/114173136/194361582-d24a74d0-f088-4c3f-b228-3077d87b9c02.png)
+
