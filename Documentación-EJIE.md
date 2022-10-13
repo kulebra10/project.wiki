@@ -1,6 +1,8 @@
 ## Servicios Web
 ### Desarrollo y exposición de servicios web
 [Normativa_desarrollo_ERPI_Servicios_v1.3.docx](https://github.com/kulebra10/project/files/9772203/Normativa_desarrollo_ERPI_Servicios_v1.3.docx)
+[exposicion_webservices.pdf](https://github.com/kulebra10/project/files/9772243/exposicion_webservices.pdf)
+
 
 ### Uso y consumo de servicios web
 [Registro de cuentas de interesados.docx](https://github.com/kulebra10/project/files/9627619/Registro.de.cuentas.de.interesados.docx)
