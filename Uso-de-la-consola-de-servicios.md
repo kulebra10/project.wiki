@@ -21,6 +21,9 @@ Haciendo doble click en alguno de los resultados devueltos veremos el detalle de
 
 ![imagen](https://user-images.githubusercontent.com/114173136/195530715-b264604c-9021-4318-9735-5dc6aad3f9c7.png)
 
+Haciendo click en la url veremos el XML del descriptor con las operaciones disponibles del mismo y resto de información:
+
+![imagen](https://user-images.githubusercontent.com/114173136/195531172-ad67e2da-3b29-4582-b81e-450388ac3233.png)
 
 
 
