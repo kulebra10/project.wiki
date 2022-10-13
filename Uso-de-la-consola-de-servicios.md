@@ -27,7 +27,10 @@ Haciendo click en la url veremos el XML del descriptor con las operaciones dispo
 
 ## Trazas
 
-Dentro de este apartado veremos las trazas de todas las consultas realizadas a los servicios
+Dentro de este apartado veremos las trazas de todas las consultas realizadas a los servicios. Pudiendo filtrar por diferentes criterios donde principalmente filtraremos por nombre de servicio que estamos probando:
+
+![imagen](https://user-images.githubusercontent.com/114173136/195531680-fcfb7808-eb26-4fc0-b270-e048c1dc7959.png)
+
 
 
 
