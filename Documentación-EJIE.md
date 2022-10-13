@@ -14,5 +14,12 @@
 
 [Tareas de tramitación .docx](https://github.com/kulebra10/project/files/9772125/Tareas.de.tramitacion.1.docx)
 
+## Dokusi
+[Definicion tipos documentales.pdf](https://github.com/kulebra10/project/files/9772241/Definicion.tipos.documentales.pdf)
+
+
+## Varios EJIE
+
+
 
 
