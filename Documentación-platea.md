@@ -6,7 +6,7 @@
 
 [Manual de Usuario - Catálogo de Configuración de Procedimientos.pdf](https://github.com/kulebra10/project/files/9772124/Manual.de.Usuario.-.Catalogo.de.Configuracion.de.Procedimientos.pdf)
 
-[Tareas de tramitación (1).docx](https://github.com/kulebra10/project/files/9772125/Tareas.de.tramitacion.1.docx)
+[Tareas de tramitación .docx](https://github.com/kulebra10/project/files/9772125/Tareas.de.tramitacion.1.docx)
 
 
 
