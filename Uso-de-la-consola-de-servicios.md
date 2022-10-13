@@ -25,6 +25,7 @@ Haciendo click en la url veremos el XML del descriptor con las operaciones dispo
 
 ![imagen](https://user-images.githubusercontent.com/114173136/195531172-ad67e2da-3b29-4582-b81e-450388ac3233.png)
 
+## Trazas
 
 
 
