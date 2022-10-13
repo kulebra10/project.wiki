@@ -28,7 +28,7 @@ Y también puedes profundizar en
 <li>las <a href='https://github.com/UDA-EJIE/uda-ejie.github.io/wiki/Arquitectura'>guías, y recomendaciones funcionales y técnicas</a></li>
 <li>las <a href="https://github.com/UDA-EJIE/uda-ejie.github.io/wiki/Componentes">utilidades, herramientas, librerías, plugins</a></li>
 <li>los <a href="https://github.com/UDA-EJIE/uda-ejie.github.io/wiki/Patrones"> patrones de usabilidad web<a></li>
-<li>la <a href='https://github.com/UDA-EJIE/uda-ejie.github.io/wiki/Documentacion'>documentación</a></li>
+<li>la <a href='https://github.com/UDA-EJIE/uda-ejie.github.io/wiki/Documentaci%C3%B3n'>documentación</a></li>
 </ul>
 
 Si, por el contrario, quieres pasar a la acción
