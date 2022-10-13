@@ -17,6 +17,10 @@ Una vez aplicado un filtro y obtenido resultado, nos aparecerán los diferentes 
 
 ![imagen](https://user-images.githubusercontent.com/114173136/194363404-1be5aa50-511e-484c-a422-61ec8ef8b19b.png)
 
+Haciendo doble click en alguno de los resultados devueltos veremos el detalle del servicio, donde lo que nos interesa es la url del descriptor del servicio (WSDL) que usaremos para hacer pruebas desde nuestra aplicación de testing de servicios como p.e el SoapUI
+
+![imagen](https://user-images.githubusercontent.com/114173136/195530715-b264604c-9021-4318-9735-5dc6aad3f9c7.png)
+
 
 
 
