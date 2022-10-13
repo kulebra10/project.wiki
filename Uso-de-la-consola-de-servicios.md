@@ -27,6 +27,7 @@ Haciendo click en la url veremos el XML del descriptor con las operaciones dispo
 
 ## Trazas
 
+Dentro de este apartado veremos las trazas de todas las consultas realizadas a los servicios
 
 
 
